@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a1a,50:3a1c71,100:39ff88&height=180&section=header&text=Medine%20Budak&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Computer%20Engineering%20Student%20%E2%80%A2%20D%C3%BCzce%20University&descAlignY=58&descSize=16" alt="Medine Budak header" width="100%"/>
+<img src="assets/header.svg" alt="Medine Budak, Computer Engineering Student, Düzce University" width="100%"/>
 
 <p>
   <a href="https://www.linkedin.com/in/medinebudak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
