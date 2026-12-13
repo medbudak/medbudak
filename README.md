@@ -3,8 +3,9 @@
 <img src="assets/header.svg" alt="Medine Budak, Computer Engineering Student, Düzce University" width="100%"/>
 
 <p>
-  <a href="https://www.linkedin.com/in/medinebudak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:m.budak378@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/medinebudak"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
+  &nbsp;
+  <a href="mailto:m.budak378@gmail.com"><img src="assets/btn-email.svg" alt="Email" height="40"/></a>
 </p>
 
 </div>
