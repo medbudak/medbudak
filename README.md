@@ -24,15 +24,6 @@ Computer Engineering student at Düzce University. Most of my projects are web p
   <img src="https://skillicons.dev/icons?i=html,css,js,python,cpp,git,github,vscode,vercel&theme=dark" alt="Tech stack"/>
 </p>
 
-## Projects
-
-| Project | Description | Stack |
-| --- | --- | --- |
-| [SOL 14: Red Horizon](https://github.com/medbudak/nasa_space_apps_hackathon_26) | Mars mission design game for NASA Space Apps 2026. Plan a crewed mission under budget, mass, power and data limits, then manage 14 sols on the surface. [Live demo](https://nasaspaceappshackathon26.vercel.app) | JavaScript |
-| [Q-Line Gaming](https://github.com/medbudak/Final-Proje) | Multi-page website for a game studio: landing, team and task pages. | HTML, CSS, JavaScript |
-| [Q-Line Quiz](https://github.com/medbudak/Q-LINE-HR-ASSESSMENT) | Software knowledge quiz with scoring and a results screen. | JavaScript |
-| [CV-Kartvizit](https://github.com/medbudak/CV-Kartvizit) | Personal digital business card page. | HTML, CSS |
-
 ## Contributions
 
 <picture>
